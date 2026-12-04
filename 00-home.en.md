@@ -1,0 +1,110 @@
+# NOVAstitch Designer — Manual
+
+NOVAstitch Designer is free software (GPL-3 licence) for **digitizing embroidery from vector artwork**, for Windows and Linux. You draw shapes and lines, choose how to stitch them, and the program computes the stitches and exports them in the machine's format.
+
+The program helps the digitizer: it is the digitizer who decides the shapes, the stitch types, the directions and the sewing order. NOVAstitch Designer provides the tools, the right starting values for the fabric, and the checks on what would sew badly.
+
+This manual describes version 0.5, in Studio mode.
+
+## How to read this manual
+
+- Menu commands are written like this: **File ▸ Save as…** (the File menu, the «Save as…» item).
+- Keys are written like this: `Ctrl+S` (hold Ctrl and press S).
+- The names of buttons, panels and windows are the ones the program shows in English. If you use the program in Italian, the same page in Italian has the Italian names.
+- Every tool page explains what the tool is for, how to use it step by step, its keys, its options, an example and the most common mistakes.
+
+## Chapters
+
+**1. Getting started**
+
+- [1.1 Installing and first start](01-01-installation.en)
+- [1.2 The workspace](01-02-workspace.en)
+- [1.3 New design, hoop and fabric](01-03-new-design.en)
+- [1.4 Opening, saving, importing](01-04-files.en)
+
+**2. View and drawing aids**
+
+- [2.1 Zoom and actual size](02-01-zoom.en)
+- [2.2 Grids, target and cursor cross](02-02-grids.en)
+- [2.3 Viewing the embroidery](02-03-viewing.en)
+- [2.4 Ruler](02-04-ruler.en)
+
+**3. Drawing shapes**
+
+- [3.1 Selecting and transforming](03-01-select.en)
+- [3.2 Pen and Curvature](03-02-pen.en)
+- [3.3 Freehand, rectangle, ellipse](03-03-shapes.en)
+- [3.4 Editing nodes and the Cutter](03-04-nodes.en)
+- [3.5 Shape builder and Combine shapes](03-05-builder.en)
+- [3.6 Effects, outlines and offsets](03-06-path.en)
+- [3.7 Shapes from the library](03-07-library.en)
+- [3.8 Digitize a picture](03-08-digitize.en)
+- [3.9 Rebuild shapes from stitches](03-09-rebuild.en)
+
+**4. Stitch types**
+
+- [4.1 Stitch properties](04-01-properties.en)
+- [4.2 Running stitch](04-02-running.en)
+- [4.3 Manual stitch](04-03-manual.en)
+- [4.4 Satin](04-04-satin.en)
+- [4.5 Tatami fill](04-05-tatami.en)
+- [4.6 Other fills](04-06-fills.en)
+- [4.7 Stitch varieties and Bisatin](04-07-varieties.en)
+- [4.8 Stitch direction](04-08-direction.en)
+- [4.9 Gradients and density](04-09-gradients.en)
+- [4.10 Cross stitch and tartan](04-10-cross-tartan.en)
+
+**5. Satin tools**
+
+- [5.1 Satin column](05-01-satin-column.en)
+- [5.2 Two-rail satin](05-02-two-rails.en)
+- [5.3 Split and direct](05-03-split-direct.en)
+- [5.4 Satin corners](05-04-corners.en)
+
+**6. Appliqué and raised work**
+
+- [6.1 Appliqué](06-01-applique.en)
+- [6.2 3D foam](06-02-foam.en)
+- [6.3 Layered 3D](06-03-layered.en)
+- [6.4 Knockdown, cutwork and basting](06-04-knockdown.en)
+
+**7. Lettering**
+
+- [7.1 The Lettering tool](07-01-text.en)
+- [7.2 Lettering tools](07-02-text-tools.en)
+
+**8. Stitch order**
+
+- [8.1 The Sequence panel](08-01-sequence.en)
+- [8.2 Start, end and connections](08-02-start-end.en)
+- [8.3 Order and routes](08-03-order.en)
+- [8.4 Organising objects](08-04-organize.en)
+
+**9. Threads and colours**
+
+- [9.1 Colours and palettes](09-01-colours.en)
+- [9.2 Fitting the design to your own threads](09-02-match-threads.en)
+- [9.3 Thread weight](09-03-thread-weight.en)
+
+**10. Checking and production**
+
+- [10.1 The Issues panel](10-01-issues.en)
+- [10.2 Test swatches and fabric calibration](10-02-swatches.en)
+- [10.3 Patch grids](10-03-patch-grid.en)
+- [10.4 Stitch-out simulation](10-04-simulation.en)
+
+**11. Export and print**
+
+- [11.1 Exporting the embroidery](11-01-export.en)
+- [11.2 The work sheet](11-02-worksheet.en)
+- [11.3 Printing and the thread list](11-03-print-threadlist.en)
+
+**12. Reference**
+
+- [12.1 Keyboard shortcuts](12-01-shortcuts.en)
+- [12.2 Preferences](12-02-preferences.en)
+- [12.3 Frequently asked questions](12-03-faq.en)
+
+## The program and this manual
+
+NOVAstitch Designer is based on Filum 0.2.1, a free digitizing program, and is developed by a digitizer. The code is on GitHub: [effepol/novastitch-designer](https://github.com/effepol/novastitch-designer). The manual is written in the project's `docs/wiki` folder, in Italian and English; the PDF version is generated from the same texts.

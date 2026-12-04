@@ -1,0 +1,1 @@
+NOVAstitch Designer è software libero (GPL-3.0-or-later), basato su Filum 0.2.1. Le pagine sono in `docs/wiki` nel repository. · NOVAstitch Designer is free software (GPL-3.0-or-later), based on Filum 0.2.1. The pages live in `docs/wiki` in the repository.
