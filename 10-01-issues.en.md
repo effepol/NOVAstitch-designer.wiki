@@ -79,7 +79,7 @@ Lines made with the automatic routes ([8.3](08-03-order.en#automatic-routes)) go
 | **Guided fill without a guide line** (warning) | A **Guided** fill has no guide line: the rows fall back to straight ones | Draw the guide line ([4.6](04-06-fills.en#guided)) |
 | **Shape too small for its crosses** (warning) | A cross stitch fill is smaller than half a cell: no cross fits | Use a smaller cell ([4.10](04-10-cross-tartan.en)) |
 | **Rung misses a rail** (warning) | A two-rail satin has a line across it (a rung) that does not cross both rails: the program ignores it | Lengthen the rung across the column with **Edit nodes** ([3.4](03-04-nodes.en)) |
-| **Rails with unequal points** (note) | The two rails of a satin have a different number of points, and there are no rungs or guides: the rails pair up by length only | Add direction guides with the **Stitch direction** tool (`D`, [4.8](04-08-direction.en)) |
+| **Rails with unequal points** (note) | The two rails of a satin have a different number of points, and there are no rungs or guides: the rails pair up by length only | Add direction guides with the **Directions** tool (`D`, [4.8](04-08-direction.en)) |
 
 ## The fabric checks
 
