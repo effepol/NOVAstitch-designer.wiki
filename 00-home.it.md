@@ -72,6 +72,7 @@ Questo manuale descrive la versione 0.5, in modalità Studio.
 
 - [7.1 Lo strumento Scritte](07-01-text.it)
 - [7.2 Strumenti per le scritte](07-02-text-tools.it)
+- [7.3 Il Creatore di font](07-03-font-creator.it)
 
 **8. Ordine di cucitura**
 
